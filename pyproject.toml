@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ioc2rule"
+version = "0.1.0"
+description = "Turn IOC lists (hashes, domains, IPs, URLs) into YARA, Suricata, Sigma, Splunk and Defender XDR KQL detections."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "ioc2rule contributors" }]
+keywords = ["ioc", "detection", "yara", "suricata", "sigma", "splunk", "kql", "dfir"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Security",
+]
+
+[project.scripts]
+ioc2rule = "ioc2rule.cli:main"
+
+[tool.setuptools]
+packages = ["ioc2rule"]

@@ -1,0 +1,22 @@
+# Example IOC list — SilverFox / ValleyRAT loader chain (public indicators only)
+# One IOC per line, or "type|value" to force a type.
+
+# sha256
+6d6ba2bc9ad414837826f7278bc3e0116f1aeda02d0c2284ed65819f5d9180a8
+afbaa946f34da2a41218d288461eea42cb8991f3172b2a3811981061ebf3ef2d
+8359c28362f9b1361f0768d930508845d0b13615b8246a145fdcd4c6229cb95b
+310a1b9d63aef275c93b3387a2652ee2261dc1a8e4a8b4537dbe03dbae79b955
+4f67662ae285337b17e537147e4783a6f307b25d61b362e7908b2595c4188f2a
+8a39f8cd0918fb04ebf9e78053dffb5e15e73f3e48fb1c824a0a13581ac75041
+
+# domains
+2027mz.oss-cn-hangzhou.aliyuncs.com
+xi12gd.oss-cn-beijing.aliyuncs.com
+
+# ipv4
+8.218.106.149
+
+# urls
+https://2027mz.oss-cn-hangzhou.aliyuncs.com/gp.dat
+https://xi12gd.oss-cn-beijing.aliyuncs.com/f.dat
+domain|ss-cn-hangzhou.aliyuncs.com
